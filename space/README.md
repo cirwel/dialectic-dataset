@@ -23,7 +23,7 @@ Interactive benchmark, `<think>` deliberation inspector, and cross-family counci
 ## What You Can Explore Here (Runs Natively on CPU)
 
 1. **Base vs. LoRA Benchmark (14 Held-Out Prompts)**:
-   - Side-by-side outputs and 7-dimension rubric scores comparing base `Qwen/Qwen3-8B` (mean score **0.1**) against [`hikewa/dialectic-qwen3-8b-lora`](https://huggingface.co/hikewa/dialectic-qwen3-8b-lora) (mean score **6.6** on a -4 to 10 scale) across 8 tradeoff questions and 6 framing-resistance questions.
+   - Side-by-side outputs and 7-dimension rubric scores comparing base `Qwen/Qwen3-8B` (mean score **0.1**) against [`hikewa/dialectic-qwen3-8b-lora`](https://huggingface.co/hikewa/dialectic-qwen3-8b-lora) (mean score **6.6** on a -4 to 10 scale) across 8 tradeoff questions and 6 framing-resistance questions. Scores come from a single LLM judge (Claude Haiku) on 14 prompts, so read them as directional.
 2. **Self-Verifying `<think>` + Cross-Family Council Audit (`v9`)**:
    - Inspect traces from the 6-stage self-verifying pipeline ([`docs/next_generation_design.md`](https://github.com/CIRWEL/dialectic-dataset/blob/main/docs/next_generation_design.md)), showing the preserved `<think>` deliberation trace, visible resolution, and independent Stage 2 verification + Stage 3 adversarial challenge verdicts across model families.
 3. **Gold-Standard Calibration (`goldset_thinking_v1`) & Live Scorer Sandbox**:
